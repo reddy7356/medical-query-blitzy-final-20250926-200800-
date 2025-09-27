@@ -1,6 +1,8 @@
 import os, glob, re
 from pathlib import Path
 from tqdm import tqdm
+import sys
+sys.path.append('.')
 from backend.app.rag.vectorstore import VectorStore
 
 INDEX_PATH = os.getenv("INDEX_PATH", "./data/index/faiss_index")
